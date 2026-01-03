@@ -1,0 +1,166 @@
+:root {
+    --primary-red: #e50914;
+    --glass: rgba(0, 0, 0, 0.7);
+    --transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+body {
+    margin: 0;
+    background: #050505;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+/* --- Top Navbar --- */
+.nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8) 0%, transparent 100%);
+    transition: background 0.3s;
+}
+
+.nav_logo { width: 100px; object-fit: contain; cursor: pointer; }
+.nav_avatar { width: 35px; border-radius: 4px; cursor: pointer; }
+
+/* --- Sidebar (Adjusted for Top Nav) --- */
+.sidebar {
+    width: 80px;
+    height: calc(100vh - 70px);
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    top: 70px; /* Sits below navbar */
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    z-index: 900;
+    border-right: 1px solid rgba(255,255,255,0.05);
+}
+
+.nav-icons .icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.icon:hover {
+    background: rgba(255,255,255,0.1);
+    transform: scale(1.1);
+}
+
+.icon.active {
+    background: var(--primary-red);
+    box-shadow: 0 0 20px rgba(229, 9, 20, 0.4);
+}
+
+/* --- Main Content Layout --- */
+.content {
+    margin-left: 80px;
+}
+
+/* --- Hero Section Refinement --- */
+.hero {
+    position: relative;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    background: url('https://wallpaperaccess.com/full/2703651.jpg') no-repeat center center/cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(77deg, #050505 20%, transparent 100%);
+}
+
+.hero-details {
+    position: relative;
+    z-index: 5;
+    max-width: 650px;
+}
+
+.title-logo {
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    font-weight: 900;
+    line-height: 0.9;
+    margin: 20px 0;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* --- Movie Row Horizontal Scroll --- */
+.movie-section {
+    padding: 40px 60px;
+}
+
+.poster-grid {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px 0;
+    scrollbar-width: none; /* Firefox */
+}
+
+.poster-grid::-webkit-scrollbar { display: none; } /* Chrome/Safari */
+
+.poster-card {
+    min-width: 200px;
+    height: 300px;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    transition: var(--transition);
+}
+
+.poster-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.poster-card:hover {
+    transform: scale(1.1);
+    z-index: 10;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.8);
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.poster-card:hover .card-overlay { opacity: 1; }
+
+.mini-play {
+    background: #fff;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+}

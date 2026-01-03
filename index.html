@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamView Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar" class="nav">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" class="nav_logo" alt="Netflix Logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png" class="nav_avatar" alt="User Avatar">
+    </nav>
+
+    <aside class="sidebar">
+        
+        <nav class="nav-icons">
+            <div class="icon"><span>🔍</span></div>
+            <div class="icon active"><span>🏠</span></div>
+            <div class="icon"><span>🎬</span></div>
+            <div class="icon"><span>📺</span></div>
+            <div class="icon"><span>📂</span></div>
+        </nav>
+        <div class="user-profile">👤</div>
+    </aside>
+
+    <main class="content">
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-details">
+                <div class="badge">TOP 10 IN THE WORLD</div>
+                <h1 class="title-logo">MONEY <span class="red">HEIST</span></h1>
+                <p class="description">Eight thieves take hostages and lock themselves in the Royal Mint of Spain as a criminal mastermind manipulates the police to carry out his plan.</p>
+                <div class="meta-info">
+                    <span class="rating">IMDb 8.8</span>
+                    <span class="year">2021</span>
+                    <span class="quality">4K Ultra HD</span>
+                </div>
+                <div class="buttons">
+                    <button class="play-btn">▶ Play Now</button>
+                    <button class="info-btn">ⓘ More Info</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="movie-section">
+            <div class="section-header">
+                <h2>Trending Now</h2>
+                <a href="#">View All</a>
+            </div>
+            <div class="poster-grid">
+                <div class="poster-card">
+                    <img src="https://media.themoviedb.org/t/p/w500/cMD9Ygz11zjJzAovURpO75Qg7rT.jpg" alt="One Piece">
+                    <div class="card-overlay">
+                        <button class="mini-play">▶</button>
+                    </div>
+                </div>
+                <div class="poster-card">
+                    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxASEBUQDw8VFRUVFhAVFRYQFRUVFRAQFhYXFxUSFhYYHSghGBolGxUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OFxAQGC0fHSUtLSstMC0rKy4rLy0rLS0tLS0tLS0tKy0tLS0rLS0tLS0rKy0rKy0tLS0tKystLS0tLf/AABEIAPYAzQMBEQACEQEDEQH/xAAcAAACAwEBAQEAAAAAAAAAAAABAgMEBQAGBwj/xABGEAABAwIEBAQCBwYDBAsAAAABAAIDBBEFEiExBhNBUSJhcYEykQcUI0KhscEzUmJy0fAkQ+EVF9PxFiVEU1SCk5Sio9L/xAAaAQEBAAMBAQAAAAAAAAAAAAAAAQIDBAUG/8QAOhEBAAIBAwIDBgQEAwkBAAAAAAECAwQRIRIxBUFhEyIyUXGBkaHB0RSx4fAVM1IjQmJykqKywvEG/9oADAMBAAIRAxEAPwD4kEBQEICiOQFFciChs5DZ1kUUQUBjYXODWgucdA1oJcT2AGpQGSMtJa4EEEghwILXA2IIOxB6IFQcg5ByAIOsigg5E2cgCKCDkQqKICAojkBRRRHINnhM0QqC6vy8tscha2TmiN82mRshia54ZvewRXq8aweSsDD9WoaOCNucT0bLiqExcImgAB7j9k+wdY6HqQCGf/u7qAyMunjzOkcyRrA5wpo2Wzve8CziCQ3K2/iNr3ugng+jWeSNzo52F/NayOPK7NJCZXRc9ztmC7HnLqSGk9rhh8U8NPoTE18rXmRrnHI0hrRfwgE/ES2xNtBe1yUHreD8VndTfYVVNh1LTZPrRaf8VVbF0t2sL7nRoNx5XsQgNfwQaosrJKsmWqfJUTNtYMhfD9Ya2HNq9wa5jew16MJQU6ngKCKOpEs8pngiD8rBFyy9wNnOc4giIEtbnNr5JCNLIPGYbQmYn7RrAMmrw91y92VoDY2ucTc9AtWXL7ON9t/w/WYIhLiODTQsEpDXwu0bNC7PE49r7tPk4A+SwxammS007Wjynif6/WOFmNmeuhAQciOQCyKCDkQEUEACAhEciigKI5AbINjAOJKujzNpXMHMLL54YpTmbfKW8xpsdTsgkrOJ8Sc6R8tVMDMGteSMmdjL5WtAADQMzvht8R7qRMT2ndUgxvFhZ4nqxYueHDmDV4s5xdbW47rH2tN9uqN/rBshYcScGgfWiGuL22Etmvcblw8yST7rGdRijvePxhdpRuw6vncAYKiVzQGC7JHlrW7MGmgHZY21OGsb2vEfeCImVx+G4m6JlEKOYNZml5ccLgXuJtzpSNXEfCCdgNFhOu00V6pyV27d16Z+SvFgeISSclsE7pGR3ynMDHB8PU+FvSyttbp6U67Xjbtvv5p0z8lPEqeojkcypbI2QhpcJc2Z4+6Tf4hoLei24stMterHMTHokxMd01DiLqXxQn7Uiznj/LjO8bf4jbV3TYd1hlxRm4v8P98/T08132XX4pJR1cxp7ct7i4wyAPikikGcRvbsQA6199Fo/h6anDWMnePOOJiY43iV6piV+s4ehq4HVeFNN2C9RRkl0kH8cROskf4rmx6zJp8kYdX5/DftE+k/KV6YtG9XkV67ByDkARAQBFciAigERyKKAojkUQEBRH0b6L8KMLTij6eWbxcmnigbmMjyQHyuvo1rSLXJAuCvnfGtR7SY0lbxXjqtMzttHlH1n5Q3Y67e83amljq6htMSHQxAVlYHvZNUCYXa2l8ByAG2rYxbva+vFXJfBinLEe/PuU4mK7f6uefvaWW287fd4njTiGoqqrwyTRtdZjYXPayONl8rW2Y4j1LvwGg9rw7RYtPh5iLTHMztvMz5zzH4bNd7TMrnFnED4YI8Mpqp8gjAfUTiRzjPUOAJY14P7Nug07eRvp0OjrlyW1eXHETPFa7do+cx85W1to6YktBjrqHDSY6kvqarMGtEheKOlGhOUOsyRxvvqPZXLo41esiL02x028tuq36xBFumvfmVypqYaHDBTU8kcslU3mVUsNTEHg/dgtZzyLF19BuddStNMeTVav2uSJrWk7Uiazt628o/mbxFdoaHDOK4TSU4oZHsfzoTNUS3cY+foY6V2UDM21wR3FjuufWafXajL/EViY6bdNY436fO0b+bKs1iNnz+vxeSombNUgPyhjAxn2bGxNBDY2ZfgAubee919Bi09cOOaY+O87zzO895nfu1TbfuuS1OF5PBR1Ofs+qZkB9RFc/gtVces6ucldvSs7/+Wy71+SKnojOeZKcrbBrACb5RoAC65t63umTPGH3acz5ve8K8EnV19rmtNKT2+c/j5fzb/AtQaODEMQafHFG2nhNgbyySDWx3tlYfS68/xSkarJp9PPaZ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" alt="Better Call Saul">
+                    <div class="card-overlay">
+                        <button class="mini-play">▶</button>
+                    </div>
+                </div>        
+                <div class="poster-card">
+                    <img src="https://resizing.flixster.com/qeGRjEC1edJQu8dLViQ1BXLeZos=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vUlRUVjYyNzkzLndlYnA=" alt="Breaking Bad">
+                    <div class="card-overlay">
+                        <button class="mini-play">▶</button>
+                    </div>
+                </div>        
+                <div class="poster-card">
+                    <img src="https://resizing.flixster.com/rFZ2Jz2ZXzIMThZzO5caPNLvlwg=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8553063_b_v13_ax.jpg" alt="Game Of Thrones">
+                    <div class="card-overlay">
+                        <button class="mini-play">▶</button>
+                    </div>
+                </div>        
+                <div class="poster-card">
+                    <img src="https://4kwallpapers.com/images/wallpapers/gachiakuta-season-1-1920x1200-23000.jpg" alt="Gachiakuta">
+                    <div class="card-overlay">
+                        <button class="mini-play">▶</button>
+                    </div>
+                </div>    
+                
+            </div>
+        </section>
+        <br>
+        <section class="movie-section">
+            <div class="section-header">
+                <h2>Anime</h2>
+                <a href="#">View All</a>
+            </div>
+            <div class="poster-grid">
+                <div class="poster-card">
+                    <img src="https://media.themoviedb.org/t/p/w500/cMD9Ygz11zjJzAovURpO75Qg7rT.jpg" alt="One Piece">
+                    <div class="card-overlay">
+                        <button class="mini-play">▶</button>
+                    </div>
+                </div>
+                <div class="poster-card">
+                    <img src="https://m.media-amazon.com/images/S/pv-target-images/dc873823327bc2148c53f4d05eea425b115c80f974f250e259d91f200606c9ba.jpg" alt="Black Clover">
+                    <div class="card-overlay">
+                        <button class="mini-play">▶</button>
+                    </div>
+                </div>    
+                <div class="poster-card">
+                    <img src="https://demonslayer-anime.com/portal/assets/img/archive/img_hashirageiko.jpg" alt="Demon Slayer">
+                    <div class="card-overlay">
+                        <button class="mini-play">▶</button>
+                    </div>    
+                </div>    
+                <div class="poster-card">
+                    <img src="https://i.pinimg.com/736x/1e/8a/39/1e8a39f20c5abf6093eccb42213e3f58.jpg" alt="Monster">
+                    <div class="card-overlay">
+                        <button class="mini-play">▶</button>
+                    </div>
+                </div>        
+                <div class="poster-card">
+                    <img src="https://4kwallpapers.com/images/wallpapers/gachiakuta-season-1-1920x1200-23000.jpg" alt="Gachiakuta">
+                    <div class="card-overlay">
+                        <button class="mini-play">▶</button>
+                    </div>    
+                </div>        
+            </div>
+            
+        </section>
+    </main>
+</body>
+</html>
